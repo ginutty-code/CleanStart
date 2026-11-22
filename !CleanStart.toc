@@ -1,8 +1,9 @@
-## Interface: 120105, 120107
+## Interface: 120105, 120107, 16001
+## Category: Chat
 ## Title: !CleanStart
 ## Notes: Captures login messages and provides a GUI to review and manage them
 ## Author: Ginutty
-## Version: 1.4.0
+## Version: 1.5.0
 ## SavedVariables: CleanStartDB
 ## IconTexture: 655994
 

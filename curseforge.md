@@ -91,6 +91,11 @@ The same applies if you /reload inside a dungeon, raid or player housing. Messag
 
 ## Change Log
 
+### 1.5.0
+
+- Added support for WoW Forever (interface 16001) - the same addon now loads on Retail and WoW Forever
+- Added `## Category: Chat` so the addon is grouped with other Chat addons in the addon list
+
 ### 1.4.0
 
 - Filtering now works inside all instance types (dungeons, raids, player housing) instead of being skipped after a /reload

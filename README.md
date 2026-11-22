@@ -22,6 +22,7 @@ A World of Warcraft addon that captures all messages during login and provides a
 1. Download the addon
 2. Extract the `!CleanStart` folder to your WoW `Interface/addons/` directory:
    - **Retail**: `World of Warcraft/_retail_/Interface/addons/`
+   - **WoW Forever**: `World of Warcraft/_forever_/Interface/AddOns/`
 3. Restart World of Warcraft or reload your UI (`/reload`)
 
 ## How It Works
