@@ -3,7 +3,7 @@
 ## Title: !CleanStart
 ## Notes: Captures login messages and provides a GUI to review and manage them
 ## Author: Ginutty
-## Version: 1.5.0
+## Version: 1.5.1
 ## SavedVariables: CleanStartDB
 ## IconTexture: 655994
 

@@ -46,7 +46,7 @@ Protect important messages from ever being filtered:
 - Debug mode: see detailed message processing info, including message IDs
 - Persistent settings: all filters and preferences are saved account-wide
 - Lightweight: minimal performance impact
-- Works in dungeons, raids and player housing
+- Works in dungeons, raids and player housing (limited in battlegrounds, see below)
 
 ## Commands
 
@@ -72,7 +72,7 @@ During login, !CleanStart captures all chat messages for a brief window.
 - System messages are shown normally
 - Your Allow/Block choices are saved and applied on future logins
 
-The same applies if you /reload inside a dungeon, raid or player housing. Messages that Blizzard marks as restricted are never inspected and always pass through untouched, and any filtering error fails open so no message is lost.
+The same applies if you /reload inside a dungeon, raid or player housing. If you /reload inside a battleground, only messages sent through print() are captured and filtered. Messages that Blizzard marks as restricted are never inspected and always pass through untouched, and any filtering error fails open so no message is lost.
 
 ## Filter Priority
 
@@ -90,6 +90,11 @@ The same applies if you /reload inside a dungeon, raid or player housing. Messag
 - No known conflicts with other addons
 
 ## Change Log
+
+### 1.5.1
+
+- Fixed an "attempted to iterate a table that cannot be accessed while tainted" error after a /reload in a battleground
+- After a /reload in a battleground, only messages sent through print() are filtered, so some addon and system messages will show
 
 ### 1.5.0
 

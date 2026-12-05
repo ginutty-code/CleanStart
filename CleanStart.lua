@@ -321,7 +321,12 @@ hookedAddMessage = function(self, msg, r, g, b, id, ...)
     if captureActive and ShouldBlockMessage(msg, id, r, g, b) then return end
     originalAddMessage(self, msg, r, g, b, id, ...)
 end
-DEFAULT_CHAT_FRAME.AddMessage = hookedAddMessage
+-- Leave AddMessage alone when loading inside a battleground: a /reload during the
+-- prep phase made Blizzard's BattlegroundChatFilters error with our taint on it.
+-- The print hook below is still installed there.
+if select(2, IsInInstance()) ~= "pvp" then
+    DEFAULT_CHAT_FRAME.AddMessage = hookedAddMessage
+end
 
 -- Same fail-open contract as ShouldBlockMessage.
 local function ShouldBlockPrint(...)
